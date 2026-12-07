@@ -1,0 +1,6 @@
+lameenc>=1.7
+mutagen>=1.46
+numpy>=1.24
+
+# tests only (decodes the MP3 back to PCM)
+miniaudio>=1.19

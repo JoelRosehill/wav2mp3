@@ -1,0 +1,16 @@
+# Bundled runtime libraries (reinstalled with pip)
+.runtime-deps/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Output
+*.mp3
+output/
+
+# OS clutter
+.DS_Store
+Thumbs.db
