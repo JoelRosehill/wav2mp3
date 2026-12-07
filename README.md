@@ -1,4 +1,17 @@
-# wav2mp3
+<h1 align="center">wav2mp3</h1>
+
+<p align="center">
+  <em>A dependency-light WAV to MP3 converter that verifies its own output and writes ID3 tags.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/language-python-3776ab?style=flat-square&labelColor=0a0a0a&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/output-mp3%20192%20kbps-8a8a8a?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/metadata-id3-c89b6a?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/interface-cli-4b5563?style=flat-square&labelColor=0a0a0a">
+</p>
+
+---
 
 A dependency-light WAV → MP3 converter that encodes at **192 kbps CBR** by default,
 verifies its own output, and writes ID3 tags.
